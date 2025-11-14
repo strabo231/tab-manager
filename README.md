@@ -120,3 +120,4 @@ Sean - Chrome Extension Developer
 ---
 
 *This is a portfolio demonstration project showcasing Chrome extension development capabilities.*
+# tab-manager
